@@ -1,4 +1,4 @@
-# General research
+## General research
 
 Algorithms on dating sites will provide an easy first step most people wouldn’t just take in real life. However, they won’t guarantee a happily ever-after.
 
@@ -94,4 +94,14 @@ People expect to be matched with others they have mutual interests with. This do
 Does this also mean they don’t want to date someone they only match, let’s say, less than 50% with when it comes to that?
 
 
-# Perform a competitor analysis
+## Perform a competitor analysis
+I looked around for a few dating sites that would either connect photographers with models, each other or something else that would have anything in common with photographer-dating.
+
+### Photographyfriendsdate
+**http://photographyfriendsdate.com/login**
+"Finding someone who have same photography interest like you & wants to live the type of creative and classy life you would have dreamed can be difficult. Finding the perfect match is a huge success for anyone."
+
+The first thing that stood out is that this site is.. well.. quite ugly. I mean, I know my own websites aren't something that's candy for the eye (actually more like the opposite) but this one comes across as quite appealing. Wouldn't think it's very pleasant to use. The second thing I noticed is that, ironically, most user's profile pictures aren't in high resolution or even a professional photograph. When on a datingsite *specifically* for photographers you'd expect a bit more than that.
+
+It's free to use, you can only put be either a man or woman looking for a man or woman.
+What's odd is that, even though I put 1970 as my birth year, the default age you're looking for is between 18 and 19. Although you can put down any country, they still use the American metric stelsel. As the website wasn't secure, I didn't finish my account and wasn't able to get access to the full site.
