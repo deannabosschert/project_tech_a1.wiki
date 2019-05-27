@@ -141,10 +141,21 @@ Every user states their role (photographer, model or both).
 - Uploading pictures of portfolio (optional)
 - Fill in own profile
 - Search for either photographer or model (or both)
-- Let the other know to be interested romantically or professional
+- Let others know to be interested romantically or professional
 - Sending messages
 - Receiving messages
+- Finding others through uploaded moodboards they're interested in shooting
 
 ## Define playful user interactions
 - Fill in + update list of concepts (ideas for shoots)
-- Share moodboard
+- Share specific moodboard
+
+## Create user journeys for users who are
+**looking all the time / mobile / anywhere / anytime**
+A photographer is casually browsing through the moodboards and finds one they think would be interesting to work out. They look into the list of equally interested models, looks at their photo's and decides they would be fit for this shoot. The photographer would not just be professionally interested in the model, but also romantically. Along with the message, they also state in-app that they would be romantically interested. The model isn't romantically interested though, so this part of the request is set back to 'professionally'. The message is about the moodboard in which they ask them if they're interested in doing a shoot of that kind. The model accepts the request and they discuss via chat where and when they'll meet.
+
+**looking on specific moments / at home / evening**
+The user adds their own moodboards to their profile. They open up their chats and find a request from another photographer/model and decides they would be romantically interested in them aswell. They accept the request with romantical interest and it appears to be both users match in this. The user is given the option to immediately share a certain moodboard with the other, and will do so. Both are interested in working out this idea and discuss when and where they'll meet.
+
+**looking from a professional point of view / at work / daytime**
+User is looking for photographers/models that are available for a shoot on a specific day/time, with professional intent only. The user opens the app, looks for photographers/models available on a specific day and send them a message with professional intent. Next, they share their moodboard with them. The other person accepts the request and via chat they'll discuss where/at what time they'll meet.
