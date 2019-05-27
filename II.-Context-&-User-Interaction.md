@@ -120,3 +120,25 @@ Apparently a photographer on Flickr (a very popular photography website) decided
 
 ### In conclusion
 The dating sites I found are quite horrible and I'd rather never open them again. They also mainly lacked the one unique thing I came for; the focus on the photography-part.
+
+## Define user intentions
+I kind of stated these before in my general research, but specifically for this concept they'd be:
+- Combining portfolio-work with dating (main goal)
+- Looking for people with the mutual interest in photography
+- Meeting equally-busy people
+
+## Define User Search
+Every user states their role (photographer, model or both).
+- [Gender] looking for [gender]
+- Photographer looking for photographer
+- Photographer looking for model
+- Model looking for photographer
+- Model looking for model
+
+
+
+Zoeken naar gelijkgestemde mensen
+Ontmoeten van gelijkgestemde mensen
+Praten met gelijkgestemden over fantasy werelden, verhalen, films, series games etc.
+Zoeken van een date met iemand die gedeelde interesses heeft
+Testen van potentiele matches d.m.v. rollenspel
