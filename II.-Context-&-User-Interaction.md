@@ -144,4 +144,7 @@ Every user states their role (photographer, model or both).
 - Let the other know to be interested romantically or professional
 - Sending messages
 - Receiving messages
+
+## Define playful user interactions
 - Fill in + update list of concepts (ideas for shoots)
+- Share moodboard
