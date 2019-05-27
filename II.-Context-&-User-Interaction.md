@@ -127,7 +127,7 @@ I kind of stated these before in my general research, but specifically for this 
 - Looking for people with the mutual interest in photography
 - Meeting equally-busy people
 
-## Define User Search
+## Define user search
 Every user states their role (photographer, model or both).
 - [Gender] looking for [gender]
 - Photographer looking for photographer
@@ -135,10 +135,13 @@ Every user states their role (photographer, model or both).
 - Model looking for photographer
 - Model looking for model
 
-
-
-Zoeken naar gelijkgestemde mensen
-Ontmoeten van gelijkgestemde mensen
-Praten met gelijkgestemden over fantasy werelden, verhalen, films, series games etc.
-Zoeken van een date met iemand die gedeelde interesses heeft
-Testen van potentiele matches d.m.v. rollenspel
+## Define user actions
+- Registering
+- Uploading pictures of themselves
+- Uploading pictures of portfolio (optional)
+- Fill in own profile
+- Search for either photographer or model (or both)
+- Let the other know to be interested romantically or professional
+- Sending messages
+- Receiving messages
+- Fill in + update list of concepts (ideas for shoots)
