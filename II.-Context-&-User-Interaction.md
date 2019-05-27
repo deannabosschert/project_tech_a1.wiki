@@ -103,5 +103,14 @@ I looked around for a few dating sites that would either connect photographers w
 
 The first thing that stood out is that this site is.. well.. quite ugly. I mean, I know my own websites aren't something that's candy for the eye (actually more like the opposite) but this one comes across as quite appealing. Wouldn't think it's very pleasant to use. The second thing I noticed is that, ironically, most user's profile pictures aren't in high resolution or even a professional photograph. When on a datingsite *specifically* for photographers you'd expect a bit more than that.
 
+New members who do not have at least 3 photos and a COMPLETE profile are subject to having profile frozen. You have to make sure your profile has 3 images. They also delete profiles that say things like... "Will fill out later or just ask me". Altough they have a specific list of rules for profile pictures, they still are all low resolution and not attractive at all.
+
 It's free to use, you can only put be either a man or woman looking for a man or woman.
-What's odd is that, even though I put 1970 as my birth year, the default age you're looking for is between 18 and 19. Although you can put down any country, they still use the American metric stelsel. As the website wasn't secure, I didn't finish my account and wasn't able to get access to the full site.
+What's odd is that, even though I put 1970 as my birth year, the default age you're looking for is between 18 and 19. Although you can put down any country, they still use the American metric system.
+
+### Photography Passions
+**https://photographypassions.com/**
+The first thing I noticed on the profile-page was the part of "You Identify As / Your Gender Is: [list] Choose Up To 5 Options More Than 1 HIGHLY Recommended" and the same of this with Sexual Orientation. The list literally already includes every possible orientation so why they do recommend selecting more than 1 is beyond me.
+
+The website has absolutely no styling at all and way too many options per page. When trying to fill in my profile I was presented with over 20 categories, including a very specific body type (?). Makes me wonder how much of which personal feature is taken into account whilst matching, as there isn't any option to let the matching mechanism know how much you value one specific interest.
+
