@@ -3,6 +3,7 @@ Overview of the dating app.
 
 ## Sitemap
 
+
 ## Wireflow
 General wireflow:
 [img]
@@ -21,13 +22,23 @@ General wireflow:
 
 
 ## Wireframes
-- Profile
-- Chats
-- Profile of other'
-
+- Home (moodboards + 10 pre-matched users + calender for the next week?)
+- Login
+- Register
+- Profile (portfolio + moodboards)
+- Profile (edit)
+- User detail (general info + portfolio + moodboards)
+- User chat
+- Chat overview
+- Moodboards overview
+- Matching screen with filter options (user in control)
+- Profiles overview
+- Calender for availability
 
 
 # Validation
 Validation of the dating app.
 
-## Testing
+## Test plan
+
+## Results
