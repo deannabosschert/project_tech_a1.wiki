@@ -1,70 +1,79 @@
 # URL
 
 ## Algemeen
-### (De gebruiker moet:)
-- Kunnen inloggen
-- De app (deels) kunnen gebruiken zonder in te loggen
-^aan de hand hiervan al kunnen zien wat de app inhoudt
-- Een account aan kunnen maken
-- Een account kunnen verwijderen
-- De gebruiker hoeft zijn/haar profiel maar deels in te vullen
-- Andere gebruikers kunnen blokkeren
-- Kunnen unmatchen
-- Interesses aan kunnen geven
-- (Profiel)foto’s kunnen uploaden
-- Randvoorwaarden (vereisten, bijv ik zoek per se een man/vrouw) aan kunnen geven
-- Kunnen matchen met andere gebruikers
-- Kunnen chatten met andere gebruikers
-- Het gebruik van de app als laagdrempelig beschouwen
-- Overal de app kunnen gebruiken
-- Op verschillende devices de site kunnen gebruiken (responsive+accessible)
-- Een overzicht kunnen zien van openstaande chats
-- Het gebruik van de app als een leuk iets ervaren
-- Leeftijdsrestrictie in kunnen stellen
-- Platform-agnostisch
+### The user must be able to:
+- Log in
+- (Partially) use the site without logging in
+- Register
+- Delete their account
+- Leave some empty spaces in their profile
+- Block other users
+- Unmatch other users
+- State their interests
+- Upload their (profile)pictures
+- Match with other users
+- Chat with other users
+- Consider usage of the site accessible
+- State if they prefer a match with a man or woman
+- Use the site everywhere
+- Use the site on every device (responsive+accessible)
+- Get an overview of the current chats
+- State an age restriction
 
-## Specifieker
-### (De gebruiker moet:)
-- Inzicht kunnen krijgen in wat er met zijn data gebeurt
-- Op naam kunnen zoeken (?)
-- Zelf de controle hebben over hoe hij matcht met anderen
-- (Push)meldingen kunnen ontvangen over een nieuwe chat
-- (Push)meldingen kunnen ontvangen over een nieuwe match
-- Zijn matches kunnen filteren op locatie (plaats)
-- Zijn matches kunnen sorteren op locatie (afstand)
-- Taal in kunnen stellen (van de app zelf)
-- De spreektaal in kunnen stellen
-- Kunnen matchen binnen specifieke(re) categorieën
-- Kunnen matchen op basis van algehele informatie
+## Specificity
+### The user must be able to:
+- Have insight in the usage of their data
+- Search by name
+- Be in control of how they match with other
+- Receive (push) notifications of new chats
+- Receive (push) notifications of new matches
+- Filter their matches based on location (place/distance)
+- Change the site language
+- Match on specific moodboards
+- Match on general/personal information
 
-## Afvragen:
-- Kwantiteit vs kwaliteit
+## To consider
+- Quantity vs quality
 
 # MoSCoW
 ## Must have
-- Kunnen inloggen
-- De app (deels) kunnen gebruiken zonder in te loggen
-- Een account aan kunnen maken
-- Een account kunnen verwijderen
-- De gebruiker hoeft zijn/haar profiel maar deels in te vullen
-- Andere gebruikers kunnen blokkeren
-- Kunnen unmatchen
-- Interesses aan kunnen geven
-- (Profiel)foto’s kunnen uploaden
-- Randvoorwaarden (vereisten, bijv ik zoek per se een man/vrouw) aan kunnen geven
-- Kunnen matchen met andere gebruikers
-- Kunnen chatten met andere gebruikers
-- Een overzicht kunnen zien van openstaande chats
-
+### The user must be able to:
+- Log in
+- (Partially) use the site without logging in
+- Register
+- Delete their account
+- Leave some empty spaces in their profile
+- State their interests
+- Upload their (profile)pictures
+- Match with other users
+- Chat with other users
+- State if they prefer a match with a man or woman
+- Match on specific moodboards
+- Upload moodboards
+- State if they're romantically or only professionally interested
 
 ## Should have
-- Het gebruik van de app als laagdrempelig beschouwen
-- Overal de app kunnen gebruiken
-- Op verschillende devices de site kunnen gebruiken (responsive+accessible)
+### The user should be able to:
+- Block other users
+- Unmatch other users
+- Consider usage of the site accessible
+- Use the site everywhere
+- Use the site on every device (responsive+accessible)
+- Filter their matches based on availability (date/time)
 
 ## Could have
-
+### The user could be able to:
+- State an age restriction
+- Have insight in the usage of their data
+- Get an overview of the current chats
+- Search by name
+- Be in control of how they match with others
+- Receive (push) notifications of new chats
+- Receive (push) notifications of new matches
+- Match on general/personal information
+- Filter their matches based on location (place/distance)
 
 ## Won't have
-
+### The user won't be able to:
+- Change the site language
 
