@@ -114,3 +114,6 @@ The first thing I noticed on the profile-page was the part of "You Identify As /
 
 The website has absolutely no styling at all and way too many options per page. When trying to fill in my profile I was presented with over 20 categories, including a very specific body type (?). Makes me wonder how much of which personal feature is taken into account whilst matching, as there isn't any option to let the matching mechanism know how much you value one specific interest.
 
+### Flickr dating group
+**https://www.flickr.com/groups/1279746@N24/**
+Apparently a photographer on Flickr (a very popular photography website) decided to decidate a group to meeting other single photographers on Flickr. Sadly, the group only contained two posts in total. Seems like a platform without any contributors to begin with, isn't worth joining.
